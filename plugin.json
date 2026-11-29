@@ -1,0 +1,11 @@
+{
+  "name": "Thai Keyboard",
+  "author": "deck",
+  "flags": [],
+  "api_version": 1,
+  "publish": {
+    "tags": ["keyboard", "thai", "language"],
+    "description": "Adds a Thai (Kedmanee) layout to the Steam on-screen keyboard.",
+    "image": ""
+  }
+}
