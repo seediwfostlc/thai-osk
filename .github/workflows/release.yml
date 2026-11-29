@@ -1,0 +1,28 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Package Decky plugin zip
+        run: |
+          mkdir -p build/thai-osk
+          cp -r plugin.json package.json README.md dist build/thai-osk/
+          [ -f LICENSE ] && cp LICENSE build/thai-osk/ || true
+          cd build && zip -r ../thai-osk.zip thai-osk
+
+      - name: Create GitHub release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: thai-osk.zip
+          generate_release_notes: true
