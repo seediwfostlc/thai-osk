@@ -5,6 +5,8 @@ reserved layout id 21 and its built-in `#KeyboardLayout_Thai` name. No Steam fil
 modified, so it keeps working across Steam updates as long as Steam's keyboard module keeps
 the same shape (the plugin panel shows an error if it can't find it).
 
+![Thai keyboard on Steam Deck](assets/screenshot.jpg)
+
 ## ติดตั้ง / Install
 
 ต้องมี [Decky Loader](https://github.com/SteamDeckHomebrew/decky-loader) ติดตั้งอยู่แล้ว

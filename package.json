@@ -1,6 +1,6 @@
 {
   "name": "thai-osk",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Thai (Kedmanee) layout for the Steam on-screen keyboard",
   "type": "module",
   "license": "BSD-3-Clause"

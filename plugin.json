@@ -4,8 +4,12 @@
   "flags": [],
   "api_version": 1,
   "publish": {
-    "tags": ["keyboard", "thai", "language"],
+    "tags": [
+      "keyboard",
+      "thai",
+      "language"
+    ],
     "description": "Adds a Thai (Kedmanee) layout to the Steam on-screen keyboard.",
-    "image": ""
+    "image": "https://raw.githubusercontent.com/seediwfostlc/thai-osk/main/assets/screenshot.jpg"
   }
 }
